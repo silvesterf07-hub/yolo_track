@@ -1,0 +1,37 @@
+/yolo_track_node:
+  ros__parameters:
+    camera_mode: "realsense"
+
+    camera_serial: ""
+    width: 320
+    height: 240
+    fps: 30
+
+    camera_topic: "/camera/image_raw"
+
+    yolo_model: "yolov8s.pt"
+    reid_model: "osnet_x0_25_msmt17.pt"
+    reid_num_classes: 751
+
+    confidence_threshold: 0.7
+    imgsz: 320
+    half: true
+    tensorrt: true
+    tensorrt_int8: true
+
+    max_age: 30
+    n_init: 2
+    max_cosine_distance: 0.4
+    nn_budget: 50
+
+    reid_alpha: 0.3
+    reid_threshold: 0.75
+    reid_temporal_frames: 3
+    reid_max_gallery_size: 100
+    reid_height: 256
+    reid_width: 128
+    reid_skip_frames: 5
+
+    publish_tracked_image: true
+    publish_detections: true
+    publish_skip: 0

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/*/lib/
+*.egg
+
+# ROS 2 colcon artifacts (workspace-level, but just in case)
+build/
+install/
+log/
+
+# Model files — large binaries, download separately (see README)
+*.pt
+*.engine
+*.pth
+*.onnx
+
+# Environment
+.env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
